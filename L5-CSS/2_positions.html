@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        div{
+            border: 1px solid palevioletred;
+        }
+        /* moves wrt to original position and retains that position */
+        .div2{
+            position: relative;
+            top: 40px;
+            left: 60px; 
+        }
+        /* .div2{
+            moves wrt viewport and leaves original space
+            position:absolute;
+            top: 100px;
+            left: 50px;
+            bottom: 50px;
+
+            background-color: palevioletred;
+        }  */
+        .grandparent{
+            position: relative;
+        }
+        /* .div2{
+            this is moving wrt grandparent now as grandparent is relative
+            position:absolute;
+            bottom: 10px;
+            left: 50px;
+            background-color: pink;
+        } */
+        /* it works with whichever ancestor dev is positioned and nearest */
+
+    </style>
+</head>
+<body>
+    <div class="grandparent" style="border: 2px solid purple;">
+        GrandParent DIV
+        <div class="Parent" style="border: 2px solid blue;">
+            I am Parent DIV
+            <div>I am div 1</div>
+            <div class ="div2">I am div 2</div>
+            <div>I am div 3</div>
+        </div>
+
+    </div>
+    
+
+    
+</body>
+</html>

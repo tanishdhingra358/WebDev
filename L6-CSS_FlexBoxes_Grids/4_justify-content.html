@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        /* .container{
+            to use Flexboxes : Parent ko display flex karo 
+            display: flex;
+        } */
+        .container{
+            /* text-align: center; */
+
+            /* height: 100vh; */
+            /* width: 60vw; */
+            /* margin: auto; */
+            display: flex;
+            border: 2px solid black;
+            background-color: aqua;
+            height: 50vh;
+            flex-wrap: wrap;
+            flex-direction: row;
+            justify-content: center;
+            /* align-items: center; */
+            align-items: baseline;
+        }
+        .div{
+            /* border: 1px solid black; */
+            height: 40px;
+            width: 50px;
+            margin: 5px;
+            background-color: orange;
+            /* display me inline krdiya toh same line me aajayenge */
+            /* display: inline; */
+        }
+        .div1{
+            flex-grow: 2;
+        }
+        .div4{
+            padding-top: 40px;
+        }
+        .div3{
+            padding-top: 20px;
+        }
+        .div2{
+            padding-top: 50px;
+        }
+        .div5{
+            flex-grow: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container" >
+        <div class="div div1"> DIV 1</div>
+        <div class="div div2"> DIV 2</div>
+        <div class="div div3"> DIV 3</div>
+        <div class="div div4"> DIV 4</div>
+        <div class="div div5"> DIV 5</div>
+        <div class="div div6"> DIV 6</div>
+
+    </div>
+
+    
+</body>
+</html>

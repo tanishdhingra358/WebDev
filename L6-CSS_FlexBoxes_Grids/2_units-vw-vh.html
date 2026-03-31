@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        /* '*' is the universal selector : All elements ko target krega*/
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .navbar{
+            height: 60px;
+            font-size: 40px;
+            color: white;
+            font-weight: 800;
+            background-color: rgb(104,104,104);
+            text-align: center;
+        }.div{
+            border: 2px solid red;
+            background-color: aquamarine;
+            /* vh refers to viewport height : it'll cover the entire screen */
+            height: calc(100vh - 60px - 4px); /*viewport height me se border and header ki height minus kari toh scroll hat jayega*/
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        I AM NAVBAR
+    </header>
+    <div class="div"></div>
+    
+</body>
+</html>

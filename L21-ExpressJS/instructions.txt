@@ -1,0 +1,25 @@
+1. Setup Project - creates package.json
+
+ >> npm init(asks for values)
+ or
+    npm init -y(puts in default values)
+
+2. npm i express
+
+3. write code in app.js :
+const express = require('express');
+const app = express();
+
+
+
+
+
+
+app.listen(4444);
+
+
+4. run code via terminal
+  >> node app.js
+
+5. to not resart everytime use nodemon app.js
+install globally - npm i -g nodemon

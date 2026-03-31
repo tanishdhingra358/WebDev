@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Specificity</title>
+    <style>
+        div{
+            color: orange !important;
+        }
+        div{
+            color: purple ;
+        }
+        /* goes from top to down so later waali apply hojayegi */
+        
+    </style>
+</head>
+<body>
+    <div class="div" id="div" style="color: red;"> I am a div </div>
+    <!-- inline gets more priority but !important trumps all -->
+</body>
+</html>

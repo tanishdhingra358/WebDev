@@ -1,0 +1,131 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    height: 60px;
+    /* position: sticky;
+    top: 0; */
+    background-color: white;
+}
+.navbar div{
+    width: 400px;
+    /* background-color: orange; */
+}
+.logo-info{
+    display: flex;
+    margin-left: 30px;
+    justify-content: center;
+    align-items: center;
+}
+.searchbox{
+    background-color: #F9F9F9 !important;
+    display: flex;
+    height: 25px;
+    margin-left: 20px;
+    padding: 10px;
+    border-radius: 25px;
+}
+.searchbox input{
+    flex-grow: 1;
+    width: 190px;
+    border: none;
+    outline: none;
+    background-color: #F9F9F9;
+    margin-left: 5px;
+}
+img{
+    height: 25px;
+}
+.flex{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+}
+.user-info{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    margin-right: 40px;
+    gap: 35px;
+}
+.user-info a{
+    color: #6B6B6B;
+    /* to remove underline */
+    text-decoration: none;
+
+}
+.user-info svg{
+    height: 40px;
+}
+.user-info img{
+    border-radius: 50%;
+    height: 35px;
+}
+
+/* Blog Part CSS*/
+
+
+.blog-section{
+    width: 85%;
+    /* height: calc(100vh - 60px); */
+    margin: auto;
+    display: flex;
+}
+.main-blogs{
+    width: 70%;
+}
+.recommended-blogs{
+    width: 30%;
+    /* border: 1px solid black; */
+    border-left: 1px solid rgb(230, 230, 230);
+    height: 100%;
+
+}
+
+.main-blogs header{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 60px;
+    border-top: 1px solid rgb(230, 230, 230);
+    border-bottom: 1px solid rgb(230, 230, 230);
+    position: sticky;
+    top: 0px;
+    display: flex;
+    /* justify-content: center; */
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+}
+
+.main-blogs-header div{
+    width: 100%;
+    /* background-color: red; */
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.main-blogs-header a{
+    text-decoration: none;
+    color: #6B6B6B;
+}
+.active{
+    position: relative;
+    color: black !important;
+}
+.active::after{
+    content: "";
+    /* window + . for emoji's */
+    border: 1px solid black;
+    width: 100%;
+    position: absolute;
+    top: 38px;
+    left:0;
+
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Medium</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .navbar{
+            display: flex;
+            justify-content: space-between;
+            height: 60px;
+            border: 1px solid black;
+            position: sticky;
+            top: 0;
+        }
+        .navbar div{
+            width: 400px;
+            /* background-color: orange; */
+        }
+        .logo-info{
+            display: flex;
+            margin-left: 30px;
+            justify-content: center;
+            align-items: center;
+        }
+        .searchbox{
+            background-color: #F9F9F9 !important;
+            display: flex;
+            height: 25px;
+            margin-left: 20px;
+            padding: 10px;
+            border-radius: 25px;
+        }
+        .searchbox input{
+            flex-grow: 1;
+            width: 190px;
+            border: none;
+            outline: none;
+            background-color: #F9F9F9;
+            margin-left: 5px;
+        }
+        img{
+            height: 25px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo-info">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Medium_%28website%29_logo.svg/2560px-Medium_%28website%29_logo.svg.png" alt="">
+            <div class="searchbox">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M4.092 11.06a6.95 6.95 0 1 1 13.9 0 6.95 6.95 0 0 1-13.9 0m6.95-8.05a8.05 8.05 0 1 0 5.13 14.26l3.75 3.75a.56.56 0 1 0 .79-.79l-3.73-3.73A8.05 8.05 0 0 0 11.042 3z" clip-rule="evenodd"></path></svg>
+                <input type="text" placeholder="Search">
+            </div>
+        </div>
+        <div class="user-info"></div>
+    </nav>
+</body>
+</html>
